@@ -1,0 +1,6 @@
+scapy
+pandas
+numpy
+streamlit
+plotly
+streamlit-autorefresh
