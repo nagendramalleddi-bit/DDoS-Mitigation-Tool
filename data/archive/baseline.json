@@ -1,0 +1,53 @@
+{
+    "observations": 78,
+    "metrics": {
+        "packets": {
+            "mean": 13.18,
+            "std": 9.16,
+            "p95": 22.6,
+            "threshold": 40.67
+        },
+        "bytes": {
+            "mean": 1041.49,
+            "std": 720.6,
+            "p95": 1816.35,
+            "threshold": 3203.29
+        },
+        "packets_per_second": {
+            "mean": 1.32,
+            "std": 0.91,
+            "p95": 2.25,
+            "threshold": 4.06
+        },
+        "tcp": {
+            "mean": 0.0,
+            "std": 0.0,
+            "p95": 0.0,
+            "threshold": 0.0
+        },
+        "udp": {
+            "mean": 0.58,
+            "std": 1.1,
+            "p95": 3.0,
+            "threshold": 3.89
+        },
+        "icmp": {
+            "mean": 12.31,
+            "std": 8.77,
+            "p95": 20.0,
+            "threshold": 38.6
+        },
+        "other": {
+            "mean": 0.29,
+            "std": 1.3,
+            "p95": 0.75,
+            "threshold": 4.2
+        },
+        "unique_sources": {
+            "mean": 1.65,
+            "std": 1.02,
+            "p95": 3.0,
+            "threshold": 4.72
+        }
+    }
+}

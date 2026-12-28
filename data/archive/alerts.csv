@@ -1,0 +1,3 @@
+timestamp,window,status,packets,bytes,exceeded_metrics,message
+2026-11-24 13:19:05,5,WARNING,8,890,udp,Unusual network traffic detected.
+2026-11-24 13:19:05,11,WARNING,18,2027,"udp, other",Unusual network traffic detected.

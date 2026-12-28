@@ -1,0 +1,38 @@
+timestamp,ip,action,reason,dry_run
+2026-11-25 12:56:59,192.168.10.5,blocked for 120s,HTTP/TCP flood (CRITICAL),True
+2026-11-25 12:59:01,192.168.10.5,unblocked,ttl expired,True
+2026-11-25 13:00:21,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),True
+2026-11-25 13:02:25,192.168.10.5,unblocked,ttl expired,True
+2026-11-26 11:32:55,192.168.10.5,blocked for 120s,HTTP/TCP flood (CRITICAL),True
+2026-11-26 11:34:56,192.168.10.5,unblocked,ttl expired,True
+2026-11-26 11:35:16,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),True
+2026-11-26 11:37:20,192.168.10.5,unblocked,ttl expired,True
+2026-11-26 12:24:40,192.168.10.5,blocked for 120s,SYN flood (CRITICAL),True
+2026-11-26 12:26:41,192.168.10.5,unblocked,ttl expired,True
+2026-11-26 12:26:41,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),True
+2026-11-26 12:28:41,192.168.10.5,unblocked,ttl expired,True
+2026-11-26 13:05:06,192.168.10.1,rate-limited 20 pkt/s,unusual traffic (WARNING),True
+2026-11-27 12:19:12,192.168.10.5,rate-limited 20 pkt/s,ICMP flood (WARNING),False
+2026-11-27 12:19:22,192.168.10.5,already limited,ICMP flood (WARNING),False
+2026-11-27 12:30:16,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),False
+2026-11-27 12:32:19,192.168.10.5,unblocked,ttl expired,False
+2026-11-27 12:32:39,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),False
+2026-11-27 12:34:41,192.168.10.5,unblocked,ttl expired,False
+2026-11-27 12:37:02,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),False
+2026-11-27 12:39:05,192.168.10.5,unblocked,ttl expired,False
+2026-12-27 13:39:25,192.168.10.5,rate-limited 20 pkt/s,ICMP flood (WARNING),True
+2026-12-27 13:39:35,192.168.10.5,already limited,ICMP flood (WARNING),True
+2026-12-27 13:42:06,192.168.10.5,blocked for 120s,SYN flood (WARNING),True
+2026-12-27 13:44:12,192.168.10.5,unblocked,ttl expired,True
+2026-12-27 13:45:43,192.168.10.5,blocked for 120s,UDP flood (CRITICAL),True
+2026-12-27 13:47:45,192.168.10.5,unblocked,ttl expired,True
+2026-12-27 13:47:45,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),True
+2026-12-27 13:49:50,192.168.10.5,unblocked,ttl expired,True
+2026-12-27 13:50:31,192.168.10.5,blocked for 120s,HTTP/TCP flood (CRITICAL),True
+2026-12-27 13:52:32,192.168.10.5,unblocked,ttl expired,True
+2026-12-27 14:00:23,192.168.10.5,rate-limited 20 pkt/s,ICMP flood (WARNING),False
+2026-12-27 14:00:33,192.168.10.5,already limited,ICMP flood (WARNING),False
+2026-12-27 14:04:03,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),False
+2026-12-27 14:06:06,192.168.10.5,unblocked,ttl expired,False
+2026-12-27 14:06:06,192.168.10.5,blocked for 120s,ICMP flood (CRITICAL),False
+2026-12-27 14:08:07,192.168.10.5,unblocked,ttl expired,False

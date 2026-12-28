@@ -1,0 +1,107 @@
+timestamp,session,window,status,attack,packets,exceeded,offenders,actions
+2026-11-25 12:56:59,20261125_125418,16,CRITICAL,HTTP/TCP flood,3530,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-25 12:57:10,20261125_125418,17,CRITICAL,HTTP/TCP flood,10215,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-25 12:58:20,20261125_125418,24,CRITICAL,UDP flood,2874,"packets, bytes, pps, udp",192.168.10.5,
+2026-11-25 12:58:31,20261125_125418,25,CRITICAL,UDP flood,2128,"packets, bytes, pps, udp",192.168.10.5,
+2026-11-25 13:00:21,20261125_125418,36,CRITICAL,ICMP flood,4534,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-25 13:00:31,20261125_125418,37,CRITICAL,ICMP flood,5463,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-25 13:01:54,20261125_125418,45,CRITICAL,HTTP/TCP flood,7080,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-25 13:02:05,20261125_125418,46,CRITICAL,HTTP/TCP flood,4242,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 11:32:55,20261126_112924,21,CRITICAL,HTTP/TCP flood,3170,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-26 11:33:05,20261126_112924,22,CRITICAL,HTTP/TCP flood,3034,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 11:33:15,20261126_112924,23,CRITICAL,HTTP/TCP flood,497,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 11:33:55,20261126_112924,27,CRITICAL,UDP flood,2040,"packets, bytes, pps, udp",192.168.10.5,
+2026-11-26 11:34:06,20261126_112924,28,CRITICAL,UDP flood,2971,"packets, bytes, pps, udp",192.168.10.5,
+2026-11-26 11:35:16,20261126_112924,35,CRITICAL,ICMP flood,3092,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-26 11:35:26,20261126_112924,36,CRITICAL,ICMP flood,6025,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-26 11:35:36,20261126_112924,37,CRITICAL,ICMP flood,559,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-26 11:36:28,20261126_112924,42,CRITICAL,HTTP/TCP flood,5125,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 11:36:40,20261126_112924,43,CRITICAL,HTTP/TCP flood,16828,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 11:36:50,20261126_112924,44,CRITICAL,HTTP/TCP flood,1954,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 12:24:40,20261126_122218,14,CRITICAL,SYN flood,4556,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-26 12:24:50,20261126_122218,15,CRITICAL,SYN flood,9018,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 12:25:00,20261126_122218,16,CRITICAL,SYN flood,815,"packets, bytes, pps, tcp, syn",192.168.10.5,
+2026-11-26 12:25:50,20261126_122218,21,WARNING,ICMP flood,411,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-26 12:26:00,20261126_122218,22,WARNING,ICMP flood,96,icmp,192.168.10.5,
+2026-11-26 12:26:30,20261126_122218,25,CRITICAL,ICMP flood,1275,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-26 12:26:41,20261126_122218,26,CRITICAL,ICMP flood,6187,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-26 12:26:51,20261126_122218,27,CRITICAL,ICMP flood,2431,"packets, bytes, pps, icmp",192.168.10.5,
+2026-11-26 13:05:06,20261126_122218,255,WARNING,unusual traffic,58,other,"192.168.10.1, 192.168.10.4",192.168.10.1: rate-limited 20 pkt/s
+2026-11-26 13:05:16,20261126_122218,256,WARNING,unusual traffic,69,udp,192.168.10.4,
+2026-11-27 12:19:12,20261127_121659,13,WARNING,ICMP flood,283,"packets, pps, icmp",192.168.10.5,192.168.10.5: rate-limited 20 pkt/s
+2026-11-27 12:19:22,20261127_121659,14,WARNING,ICMP flood,275,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already limited
+2026-11-27 12:30:16,20261127_121659,79,CRITICAL,ICMP flood,2421,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-27 12:30:26,20261127_121659,80,CRITICAL,ICMP flood,3221,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:30:37,20261127_121659,81,CRITICAL,ICMP flood,3324,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:30:47,20261127_121659,82,CRITICAL,ICMP flood,3268,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:30:57,20261127_121659,83,CRITICAL,ICMP flood,3141,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:31:07,20261127_121659,84,CRITICAL,ICMP flood,3127,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:31:17,20261127_121659,85,CRITICAL,ICMP flood,3076,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:31:28,20261127_121659,86,CRITICAL,ICMP flood,3153,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:32:39,20261127_121659,93,CRITICAL,ICMP flood,1810,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-27 12:32:49,20261127_121659,94,CRITICAL,ICMP flood,3412,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:00,20261127_121659,95,CRITICAL,ICMP flood,3158,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:10,20261127_121659,96,CRITICAL,ICMP flood,3284,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:20,20261127_121659,97,CRITICAL,ICMP flood,3254,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:30,20261127_121659,98,CRITICAL,ICMP flood,3254,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:40,20261127_121659,99,CRITICAL,ICMP flood,3266,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:33:50,20261127_121659,100,CRITICAL,ICMP flood,3110,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:34:01,20261127_121659,101,CRITICAL,ICMP flood,3083,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:34:11,20261127_121659,102,CRITICAL,ICMP flood,2211,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:37:02,20261127_121659,119,CRITICAL,ICMP flood,1571,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-11-27 12:37:13,20261127_121659,120,CRITICAL,ICMP flood,3326,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:37:23,20261127_121659,121,CRITICAL,ICMP flood,3586,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:37:33,20261127_121659,122,CRITICAL,ICMP flood,3378,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:37:43,20261127_121659,123,CRITICAL,ICMP flood,3482,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:37:54,20261127_121659,124,CRITICAL,ICMP flood,3334,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:38:04,20261127_121659,125,CRITICAL,ICMP flood,3237,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:38:14,20261127_121659,126,CRITICAL,ICMP flood,3197,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:38:24,20261127_121659,127,CRITICAL,ICMP flood,3313,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-11-27 12:38:34,20261127_121659,128,CRITICAL,ICMP flood,1218,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:39:25,20261227_132600,80,WARNING,ICMP flood,231,"packets, pps, icmp",192.168.10.5,192.168.10.5: rate-limited 20 pkt/s
+2026-12-27 13:39:35,20261227_132600,81,WARNING,ICMP flood,314,"packets, pps, icmp",192.168.10.5,192.168.10.5: already limited
+2026-12-27 13:42:06,20261227_132600,96,WARNING,SYN flood,213,"packets, pps, tcp, syn",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 13:42:16,20261227_132600,97,CRITICAL,SYN flood,4624,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:42:27,20261227_132600,98,CRITICAL,SYN flood,9305,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:42:38,20261227_132600,99,CRITICAL,SYN flood,9132,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:42:48,20261227_132600,100,CRITICAL,SYN flood,9337,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:42:59,20261227_132600,101,CRITICAL,SYN flood,8253,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:43:10,20261227_132600,102,CRITICAL,SYN flood,9242,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:43:21,20261227_132600,103,CRITICAL,SYN flood,9085,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:43:31,20261227_132600,104,CRITICAL,SYN flood,9189,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:43:42,20261227_132600,105,CRITICAL,SYN flood,5390,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:45:43,20261227_132600,117,CRITICAL,UDP flood,2892,"packets, bytes, pps, udp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 13:45:53,20261227_132600,118,CRITICAL,UDP flood,2922,"packets, bytes, pps, udp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:46:03,20261227_132600,119,CRITICAL,UDP flood,3163,"packets, bytes, pps, udp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:46:13,20261227_132600,120,CRITICAL,UDP flood,509,"packets, bytes, pps, udp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:47:35,20261227_132600,128,CRITICAL,ICMP flood,3125,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:47:45,20261227_132600,129,CRITICAL,ICMP flood,5802,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 13:47:57,20261227_132600,130,CRITICAL,ICMP flood,4431,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:48:07,20261227_132600,131,CRITICAL,ICMP flood,6200,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:48:18,20261227_132600,132,CRITICAL,ICMP flood,6721,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:48:28,20261227_132600,133,CRITICAL,ICMP flood,6091,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:48:39,20261227_132600,134,CRITICAL,ICMP flood,6495,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:48:49,20261227_132600,135,CRITICAL,ICMP flood,6573,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:49:00,20261227_132600,136,CRITICAL,ICMP flood,6413,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:49:10,20261227_132600,137,CRITICAL,ICMP flood,1952,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:50:31,20261227_132600,145,CRITICAL,HTTP/TCP flood,1084,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 13:50:42,20261227_132600,146,CRITICAL,HTTP/TCP flood,15634,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 13:50:52,20261227_132600,147,CRITICAL,HTTP/TCP flood,5291,"packets, bytes, pps, tcp, syn",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:00:23,20261227_135722,18,WARNING,ICMP flood,350,"packets, pps, icmp",192.168.10.5,192.168.10.5: rate-limited 20 pkt/s
+2026-12-27 14:00:33,20261227_135722,19,WARNING,ICMP flood,185,"packets, pps, icmp",192.168.10.5,192.168.10.5: already limited
+2026-12-27 14:04:03,20261227_135722,40,CRITICAL,ICMP flood,3240,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 14:04:13,20261227_135722,41,CRITICAL,ICMP flood,3176,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:04:24,20261227_135722,42,CRITICAL,ICMP flood,3313,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:04:34,20261227_135722,43,CRITICAL,ICMP flood,3142,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:04:44,20261227_135722,44,CRITICAL,ICMP flood,3198,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:04:54,20261227_135722,45,CRITICAL,ICMP flood,2280,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:05:25,20261227_135722,48,WARNING,ICMP flood,107,"packets, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:05:35,20261227_135722,49,CRITICAL,ICMP flood,3476,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:05:45,20261227_135722,50,CRITICAL,ICMP flood,3492,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:05:55,20261227_135722,51,CRITICAL,ICMP flood,3299,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:06:06,20261227_135722,52,CRITICAL,ICMP flood,3361,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: blocked for 120s
+2026-12-27 14:06:16,20261227_135722,53,CRITICAL,ICMP flood,3379,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:06:26,20261227_135722,54,CRITICAL,ICMP flood,3336,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:06:36,20261227_135722,55,CRITICAL,ICMP flood,3345,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:06:47,20261227_135722,56,CRITICAL,ICMP flood,3244,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
+2026-12-27 14:06:57,20261227_135722,57,CRITICAL,ICMP flood,2442,"packets, bytes, pps, icmp",192.168.10.5,192.168.10.5: already blocked
